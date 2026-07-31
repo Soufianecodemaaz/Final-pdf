@@ -1,0 +1,108 @@
+{
+  "common": {
+    "siteName": "BalticPDF",
+    "tagline": "Nemokami ir saugūs internetiniai PDF įrankiai",
+    "description": "Galingi, greiti ir visiškai nemokami PDF įrankiai, sukurti Baltijos šalims ir naudotojams visame pasaulyje. Jungkite, skaldykite, gniaužkite ir saugokite PDF internetu be diegimo.",
+    "freeBadge": "100% Nemokama pirmaisiais metais",
+    "noAdsBadge": "Greita ir Saugu",
+    "privacyNotice": "Failai automatiškai ištrinami iš serverio atminties iškart po apdorojimo. Jūsų privatumas visiškai apsaugotas.",
+    "selectFile": "Pasirinkti PDF failą",
+    "dropFilesHere": "Įtempkite failus čia arba ieškokite",
+    "processing": "Apdorojamas failas...",
+    "download": "Atsisiųsti failą",
+    "convertMore": "Apdoroti kitą failą",
+    "errorOccurred": "Apdorojimo metu įvyko klaida. Bandykite dar kartą su galiojančiu PDF failu.",
+    "maxFileSize": "Maksimalus failo dydis: 50MB",
+    "supportedLanguages": "Palaikomos kalbos",
+    "switchLanguage": "Keisti kalbą",
+    "faqSectionTitle": "Dažnai užduodami klausimai",
+    "relatedTools": "Susiję PDF įrankiai",
+    "howItWorks": "Kaip tai veikia",
+    "featuresTitle": "Kodėl verta rinktis BalticPDF?"
+  },
+  "nav": {
+    "home": "Pradžia",
+    "allTools": "Visi įrankiai",
+    "merge": "Sujungti PDF",
+    "split": "Padalinti PDF",
+    "compress": "Suspausti PDF",
+    "pricing": "Kainos",
+    "blog": "Tinklaraštis",
+    "proUpgrade": "Gaukite Pro"
+  },
+  "hero": {
+    "title": "Visi reikalingi PDF įrankiai vienoje vietoje",
+    "subtitle": "Greiti, saugūs ir nemokami internetiniai PDF įrankiai, pritaikyti Lietuvos, Latvijos, Estijos ir viso pasaulio naudotojams.",
+    "searchPlaceholder": "Iškoti PDF įrankio (pvz., Sujungti, Suspausti, Konvertuoti)...",
+    "popularTools": "Populiariausi įrankiai"
+  },
+  "tools": {
+    "convertPdfToWord": {
+      "title": "Konvertuoti PDF į Word",
+      "shortDesc": "Tiksliai konvertuokite savo PDF dokumentus į redaguojamus Microsoft Word (.docx) failus.",
+      "category": "Konvertuoti",
+      "badge": "Populiaru"
+    },
+    "convertWordToPdf": {
+      "title": "Konvertuoti Word į PDF",
+      "shortDesc": "Paverskite DOC ir DOCX failus į profesionalius, švarius PDF dokumentus.",
+      "category": "Konvertuoti",
+      "badge": "Svarbu"
+    },
+    "mergePdf": {
+      "title": "Sujungti PDF",
+      "shortDesc": "Sujunkite kelis PDF failus į vieną tvarkingą dokumentą per kelias sekundes.",
+      "category": "Organizuoti",
+      "badge": "Dažniausiai naudojama"
+    },
+    "splitPdf": {
+      "title": "Padalinti PDF",
+      "shortDesc": "Atskirkite PDF puslapius arba išskirkite konkrečius puslapius į naujus PDF failus.",
+      "category": "Organizuoti",
+      "badge": "Populiaru"
+    },
+    "compressPdf": {
+      "title": "Suspausti PDF",
+      "shortDesc": "Sumažinkite PDF failo dydį neprarandami dokumento kokybės ir aiškumo.",
+      "category": "Optimizuoti",
+      "badge": "Greita"
+    },
+    "pdfToJpg": {
+      "title": "PDF į JPG",
+      "shortDesc": "Išskirkite visus puslapius iš PDF ir paverskite juos aukštos kokybės JPG vaizdais.",
+      "category": "Konvertuoti",
+      "badge": "Vaizdas"
+    },
+    "jpgToPdf": {
+      "title": "JPG į PDF",
+      "shortDesc": "Paverskite JPG, PNG ir WebP vaizdus į švarų PDF dokumentą akimirksniu.",
+      "category": "Konvertuoti",
+      "badge": "Vaizdas"
+    },
+    "rotatePdf": {
+      "title": "Pasukti PDF",
+      "shortDesc": "Pasukite atskirus arba visus PDF puslapius pagal arba prieš laikrodžio rodyklę.",
+      "category": "Organizuoti",
+      "badge": "Greita"
+    },
+    "unlockPdf": {
+      "title": "Atrakinti PDF",
+      "shortDesc": "Pašalinkite slaptažodžio apsaugą ir apribojimus iš užrakintų PDF failų.",
+      "category": "Sauga",
+      "badge": "Komunalinis"
+    },
+    "protectPdf": {
+      "title": "Apsaugoti PDF",
+      "shortDesc": "Užšifruokite savo konfidencialius PDF failus saugiu slaptažodžiu nuo neautorizuotos prieigos.",
+      "category": "Sauga",
+      "badge": "Saugu"
+    }
+  },
+  "footer": {
+    "rights": "Visos teisės saugomos.",
+    "privacy": "Privatumo politika",
+    "terms": "Naudojimo sąlygos",
+    "pricing": "Kainų planai",
+    "aboutBaltic": "Sukurta specialiai naudotojams Lietuvoje, Latvijoje, Estijoje ir visame pasaulyje su aukščiausiu privatumu."
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "common": {
+    "siteName": "BalticPDF",
+    "tagline": "Tasuta ja turvalised veebipõhised PDF-tööriistad",
+    "description": "Võimsad, kiired ja täiesti tasuta PDF-tööriistad, mis on loodud Balti riikide ja kasutajate jaoks kogu maailmas. Ühendage, jagage, tihendage ja kaitske PDF-e veebis ilma installimiseta.",
+    "freeBadge": "100% Tasuta esimesel aastal",
+    "noAdsBadge": "Kiire ja Turvaline",
+    "privacyNotice": "Failid kustutatakse serveri mälust automaatselt kohe pärast töötlemist. Teie privaatsus on täielikult kaitstud.",
+    "selectFile": "Vali PDF-fail",
+    "dropFilesHere": "Lohista failid siia või lehitse",
+    "processing": "Faili töötlemine...",
+    "download": "Laadi fail alla",
+    "convertMore": "Töötle teist faili",
+    "errorOccurred": "Töötlemisel tekkis viga. Palun proovige uuesti kehtiva PDF-failiga.",
+    "maxFileSize": "Maksimaalne faili suurus: 50MB",
+    "supportedLanguages": "Toetatud keeled",
+    "switchLanguage": "Muuda keelt",
+    "faqSectionTitle": "Korduma kippuvad küsimused",
+    "relatedTools": "Seotud PDF-tööriistad",
+    "howItWorks": "Kuidas see töötab",
+    "featuresTitle": "Miks valida BalticPDF?"
+  },
+  "nav": {
+    "home": "Avaleht",
+    "allTools": "Kõik tööriistad",
+    "merge": "Ühenda PDF",
+    "split": "Jaga PDF",
+    "compress": "Tihenda PDF",
+    "pricing": "Hinnad",
+    "blog": "Blogi",
+    "proUpgrade": "Hangi Pro"
+  },
+  "hero": {
+    "title": "Kõik vajalikud PDF-tööriistad ühes kohas",
+    "subtitle": "Kiired, turvalised ja tasuta veebipõhised PDF-tööriistad Eesti, Läti, Leedu ja maailma kasutajatele.",
+    "searchPlaceholder": "Otsi PDF-tööriista (nt Ühenda, Tihenda, Teisenda)...",
+    "popularTools": "Populaarsed tööriistad"
+  },
+  "tools": {
+    "convertPdfToWord": {
+      "title": "Teisenda PDF Wordiks",
+      "shortDesc": "Teisendage oma PDF-dokumendid täpselt muudetavateks Microsoft Wordi (.docx) failideks.",
+      "category": "Teisenda",
+      "badge": "Populaarne"
+    },
+    "convertWordToPdf": {
+      "title": "Teisenda Word PDF-iks",
+      "shortDesc": "Muutke DOC ja DOCX failid professionaalseteks puhasteks PDF-dokumentideks.",
+      "category": "Teisenda",
+      "badge": "Oluline"
+    },
+    "mergePdf": {
+      "title": "Ühenda PDF",
+      "shortDesc": "Ühendage mitu PDF-faili ühte korrastatud dokumenti mõne sekundiga.",
+      "category": "Korralda",
+      "badge": "Enim kasutatud"
+    },
+    "splitPdf": {
+      "title": "Jaga PDF",
+      "shortDesc": "Eraldage PDF-lehed või eraldage konkreetsed lehevahemikud uuteks PDF-failideks.",
+      "category": "Korralda",
+      "badge": "Populaarne"
+    },
+    "compressPdf": {
+      "title": "Tihenda PDF",
+      "shortDesc": "Vähendage PDF-faili suurust ilma dokumendi kvaliteeti ja selgust kaotamata.",
+      "category": "Optimeeri",
+      "badge": "Kiire"
+    },
+    "pdfToJpg": {
+      "title": "PDF JPG-ks",
+      "shortDesc": "Eraldage kõik lehed PDF-ist ja teisendage need kvaliteetseteks JPG-piltideks.",
+      "category": "Teisenda",
+      "badge": "Pilt"
+    },
+    "jpgToPdf": {
+      "title": "JPG PDF-iks",
+      "shortDesc": "Muutke JPG, PNG ja WebP pildid koheselt puhtaks PDF-dokumendiks.",
+      "category": "Teisenda",
+      "badge": "Pilt"
+    },
+    "rotatePdf": {
+      "title": "Pööra PDF-i",
+      "shortDesc": "Pöörake üksikuid või kõiki PDF-i lehti päripäeva või vastupäeva.",
+      "category": "Korralda",
+      "badge": "Kiire"
+    },
+    "unlockPdf": {
+      "title": "Ava PDF-i lukustus",
+      "shortDesc": "Eemaldage paroolikaitse ja piirangud lukustatud PDF-failidelt.",
+      "category": "Turvalisus",
+      "badge": "Tööriist"
+    },
+    "protectPdf": {
+      "title": "Kaitse PDF-i",
+      "shortDesc": "Krüptige oma tundlikud PDF-failid tugeva parooliga volitamata juurdepääsu vältimiseks.",
+      "category": "Turvalisus",
+      "badge": "Turvaline"
+    }
+  },
+  "footer": {
+    "rights": "Kõik õigused kaitstud.",
+    "privacy": "Privaatsuspoliitika",
+    "terms": "Kasutustingimused",
+    "pricing": "Hinnaplaanid",
+    "aboutBaltic": "Loodud spetsiaalselt kasutajatele Eestis, Lätis, Leedus ja kogu maailmas kõrge privaatsusega."
+  }
+}
