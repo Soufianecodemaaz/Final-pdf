@@ -1,0 +1,108 @@
+{
+  "common": {
+    "siteName": "BalticPDF",
+    "tagline": "Free & Secure Online PDF Tools",
+    "description": "Powerful, fast, and completely free PDF tools built for the Baltic region and users worldwide. Merge, split, compress, convert, and secure PDFs online with zero installation.",
+    "freeBadge": "100% Free First Year",
+    "noAdsBadge": "Fast & Secure",
+    "privacyNotice": "Files are automatically deleted from server memory after processing. Your privacy is 100% protected.",
+    "selectFile": "Select PDF File",
+    "dropFilesHere": "Drag & drop your files here or browse",
+    "processing": "Processing your file...",
+    "download": "Download File",
+    "convertMore": "Process Another File",
+    "errorOccurred": "An error occurred during processing. Please try again with a valid PDF file.",
+    "maxFileSize": "Maximum file size: 50MB",
+    "supportedLanguages": "Supported Languages",
+    "switchLanguage": "Change Language",
+    "faqSectionTitle": "Frequently Asked Questions",
+    "relatedTools": "Related PDF Tools",
+    "howItWorks": "How it works",
+    "featuresTitle": "Why Choose BalticPDF?"
+  },
+  "nav": {
+    "home": "Home",
+    "allTools": "All Tools",
+    "merge": "Merge PDF",
+    "split": "Split PDF",
+    "compress": "Compress PDF",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "proUpgrade": "Go Pro"
+  },
+  "hero": {
+    "title": "Every tool you need to work with PDFs in one place",
+    "subtitle": "Fast, safe, and free online PDF utilities tailored for Latvia, Lithuania, Estonia, and global users.",
+    "searchPlaceholder": "Search for a PDF tool (e.g., Merge, Compress, Convert)...",
+    "popularTools": "Popular tools"
+  },
+  "tools": {
+    "convertPdfToWord": {
+      "title": "PDF to Word Converter",
+      "shortDesc": "Convert your PDF documents into editable Microsoft Word (.docx) files accurately.",
+      "category": "Convert",
+      "badge": "Popular"
+    },
+    "convertWordToPdf": {
+      "title": "Word to PDF Converter",
+      "shortDesc": "Transform DOC and DOCX files into professional, clean PDF documents.",
+      "category": "Convert",
+      "badge": "Essential"
+    },
+    "mergePdf": {
+      "title": "Merge PDF",
+      "shortDesc": "Combine multiple PDF files into one single organized document in seconds.",
+      "category": "Organize",
+      "badge": "Most Used"
+    },
+    "splitPdf": {
+      "title": "Split PDF",
+      "shortDesc": "Separate PDF pages or extract specific page ranges into new standalone PDFs.",
+      "category": "Organize",
+      "badge": "Popular"
+    },
+    "compressPdf": {
+      "title": "Compress PDF",
+      "shortDesc": "Reduce PDF file size without sacrificing document quality or clarity.",
+      "category": "Optimize",
+      "badge": "Fast"
+    },
+    "pdfToJpg": {
+      "title": "PDF to JPG",
+      "shortDesc": "Extract all pages from a PDF and convert them into high-quality JPG images.",
+      "category": "Convert",
+      "badge": "Image"
+    },
+    "jpgToPdf": {
+      "title": "JPG to PDF",
+      "shortDesc": "Convert JPG, PNG, and WebP images into a clean PDF document instantly.",
+      "category": "Convert",
+      "badge": "Image"
+    },
+    "rotatePdf": {
+      "title": "Rotate PDF",
+      "shortDesc": "Rotate individual or all pages of a PDF document clockwise or counterclockwise.",
+      "category": "Organize",
+      "badge": "Quick"
+    },
+    "unlockPdf": {
+      "title": "Unlock PDF",
+      "shortDesc": "Remove password protection and restrictions from owner-locked PDF files.",
+      "category": "Security",
+      "badge": "Utility"
+    },
+    "protectPdf": {
+      "title": "Protect PDF",
+      "shortDesc": "Encrypt your sensitive PDF files with a strong password to prevent unauthorized access.",
+      "category": "Security",
+      "badge": "Secure"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "pricing": "Pricing Plans",
+    "aboutBaltic": "Built specifically for users across Latvia, Lithuania, Estonia, and worldwide with low latency and supreme privacy."
+  }
+}

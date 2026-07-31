@@ -1,0 +1,108 @@
+{
+  "common": {
+    "siteName": "BalticPDF",
+    "tagline": "Bezmaksas un droši tiešsaistes PDF rīki",
+    "description": "Jaudīgi, ātri un pilnīgi bezmaksas PDF rīki, kas izstrādāti Baltijas valstīm un lietotājiem visā pasaulē. Apvienojiet, sadaliet, saspiediet un aizsargājiet PDF tiešsaistē bez uzstādīšanas.",
+    "freeBadge": "100% Bezmaksas pirmajā gadā",
+    "noAdsBadge": "Ātri un Droši",
+    "privacyNotice": "Faili tiek automātiski izdzēsti no servera atmiņas tūlīt pēc apstrādes. Jūsu konfidencialitāte ir pilnībā aizsargāta.",
+    "selectFile": "Izvēlēties PDF failu",
+    "dropFilesHere": "Ievelciet failus šeit vai pārlūkojiet",
+    "processing": "Apstrādā failu...",
+    "download": "Lejupielādēt failu",
+    "convertMore": "Apstrādāt citu failu",
+    "errorOccurred": "Apstrādes laikā radās kļūda. Lūdzu, mēģiniet vēlreiz ar derīgu PDF failu.",
+    "maxFileSize": "Maksimālais faila izmērs: 50MB",
+    "supportedLanguages": "Atbalstītās valodas",
+    "switchLanguage": "Mainīt valodu",
+    "faqSectionTitle": "Biežāk uzdotie jautājumi",
+    "relatedTools": "Saistītie PDF rīki",
+    "howItWorks": "Kā tas strādā",
+    "featuresTitle": "Kāpēc izvēlēties BalticPDF?"
+  },
+  "nav": {
+    "home": "Sākums",
+    "allTools": "Visi rīki",
+    "merge": "Apvienot PDF",
+    "split": "Sadalīt PDF",
+    "compress": "Saspiest PDF",
+    "pricing": "Cenas",
+    "blog": "Blogs",
+    "proUpgrade": "Pāriet uz Pro"
+  },
+  "hero": {
+    "title": "Visi nepieciešamie PDF rīki vienuviet",
+    "subtitle": "Ātri, droši un bezmaksas tiešsaistes PDF rīki, kas pielāgoti Latvijas, Lietuvas, Igaunijas un pasaules lietotājiem.",
+    "searchPlaceholder": "Meklēt PDF rīku (piem., Apvienot, Saspiest, Konvertēt)...",
+    "popularTools": "Populārākie rīki"
+  },
+  "tools": {
+    "convertPdfToWord": {
+      "title": "Konvertēt PDF uz Word",
+      "shortDesc": "Pārveidojiet savus PDF dokumentus rediģējamos Microsoft Word (.docx) failos precīzi un ātri.",
+      "category": "Konvertēt",
+      "badge": "Populārs"
+    },
+    "convertWordToPdf": {
+      "title": "Konvertēt Word uz PDF",
+      "shortDesc": "Pārvērtiet DOC un DOCX failus profesionālos, tīros PDF dokumentos tiešsaistē.",
+      "category": "Konvertēt",
+      "badge": "Būtisks"
+    },
+    "mergePdf": {
+      "title": "Apvienot PDF",
+      "shortDesc": "Apvienojiet vairākus PDF failus vienā sakārtotā dokumentā sekunžu laikā.",
+      "category": "Organizēt",
+      "badge": "Visvairāk lietotais"
+    },
+    "splitPdf": {
+      "title": "Sadalīt PDF",
+      "shortDesc": "Atdaliet PDF lapas vai izvelciet konkrētas lapas jaunos, atsevišķos PDF failos.",
+      "category": "Organizēt",
+      "badge": "Populārs"
+    },
+    "compressPdf": {
+      "title": "Saspiest PDF",
+      "shortDesc": "Samaziniet PDF faila izmēru, nezaudējot dokumenta kvalitāti un skaidrību.",
+      "category": "Optimizēt",
+      "badge": "Ātrs"
+    },
+    "pdfToJpg": {
+      "title": "PDF uz JPG",
+      "shortDesc": "Izvelciet visas lapas no PDF un pārvērtiet tās augstas kvalitātes JPG attēlos.",
+      "category": "Konvertēt",
+      "badge": "Attēls"
+    },
+    "jpgToPdf": {
+      "title": "JPG uz PDF",
+      "shortDesc": "Pārveidojiet JPG, PNG un WebP attēlus tīrā PDF dokumentā nekavējoties.",
+      "category": "Konvertēt",
+      "badge": "Attēls"
+    },
+    "rotatePdf": {
+      "title": "Pagriezt PDF",
+      "shortDesc": "Pagrieziet atsevišķas vai visas PDF lapas pulksteņrādītāja virzienā vai pretēji.",
+      "category": "Organizēt",
+      "badge": "Ātrs"
+    },
+    "unlockPdf": {
+      "title": "Atbloķēt PDF",
+      "shortDesc": "Noņemiet paroles aizsardzību un ierobežojumus no aizslēgtiem PDF failiem.",
+      "category": "Drošība",
+      "badge": "Līdzeklis"
+    },
+    "protectPdf": {
+      "title": "Aizsargāt PDF",
+      "shortDesc": "Šifrējiet savus konfidenciālos PDF failus ar drošu paroli pret neautorizētu piekļuvi.",
+      "category": "Drošība",
+      "badge": "Drošs"
+    }
+  },
+  "footer": {
+    "rights": "Visas tiesības aizsargātas.",
+    "privacy": "Privātuma politika",
+    "terms": "Lietošanas noteikumi",
+    "pricing": "Cenu plāni",
+    "aboutBaltic": "Izstrādāts īpaši lietotājiem Latvijā, Lietuvā, Igaunijā un visā pasaulē ar augstu konfidencialitāti."
+  }
+}

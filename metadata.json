@@ -1,0 +1,6 @@
+{
+  "name": "BalticPDF - Professional PDF Tools",
+  "description": "Fast, secure, and free online PDF tools for Latvia, Lithuania, Estonia, and worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
